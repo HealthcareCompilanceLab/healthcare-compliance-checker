@@ -35,7 +35,6 @@ We are fourth-year Information Sciences students at **Sheridan College** with a 
 The project is designed as a proof-of-concept that helps evaluate whether important security safeguards are in place in healthcare environments. It does not process or store live patient health information. Instead, it focuses on security-related indicators, compliance validation, and evidence-based reporting.
 
 ### Team Members
-- **Allen Jones** - Researcher
 - **Kasinadhan Udayakumar** — Technical Lead
 
 ---
